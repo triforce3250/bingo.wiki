@@ -1,4 +1,4 @@
-### Goals changed (beta10.3.2, 2023-08-14 #1)
+### Goals changed
 
 **Fill 20 Item Inventory Slots**
 * Changed type **bothzl** from **-2** to **-4.5**

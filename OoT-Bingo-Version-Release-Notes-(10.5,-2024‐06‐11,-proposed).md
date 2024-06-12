@@ -501,3 +501,106 @@
 
 **Defeat a Skull Kid**
 * Changed rowtype **ms** from **3.25** to **1**
+
+Short Bingo
+
+### Added goals
+* Goal *20 Different Skulltulas* was added
+* Goal *Clear 4 Silver Rupee Rooms* was added
+* Goal *Defeat 3 Different Stalfos* was added
+* Goal *6 Different Unused Keys in Gerudo Training Grounds* was added
+* Goal *Exactly 30 Deku Sticks* was added
+* Goal *Exactly 20 Deku Sticks* was added
+
+### Removed goals
+* Goal *Spooky Mask* was removed
+* Goal *Two Fairy Spells* was removed
+* Goal *Nayru's Love* was removed
+* Goal *Defeat 5 Different Stalfos* was removed
+* Goal *4 Songs* was removed
+* Goal *Both HPs in Lost Woods* was removed
+* Goal *9 Magic Beans* was removed
+* Goal *6 Unused Keys in Gerudo Training Grounds* was removed
+* Goal *30 Deku Sticks* was removed
+* Goal *20 Deku Sticks* was removed
+
+### Changed goals
+
+**Din's Fire**
+* Changed **time** from **17.5** to **12.75**
+
+**Farore's Wind**
+* Changed **time** from **17.25** to **12.75**
+
+**3 Songs**
+* Changed **time** from **13.5** to **12.75**
+
+**Silver Gauntlets**
+* Changed **time** from **13.75** to **12.75**
+
+**Goron Bracelet**
+* Changed **time** from **13** to **12**
+
+**Double Magic**
+* Changed **time** from **12.75** to **11.75**
+
+**Magic Bar**
+* Changed **time** from **11** to **10**
+
+**Defeat a Skull Kid**
+* Changed **time** from **10** to **2**
+* Removed type **saria** (was **2.75**)
+* Removed type **zl** (was **5.5**)
+* Added subtype **saria** with value **1**
+
+**Beat Jabu-Jabu's Belly**
+* Changed **time** from **9.25** to **9.75**
+
+**Defeat Barinade**
+* Changed **time** from **9.25** to **9.5**
+
+**Map & Compass in Jabu-Jabu**
+* Changed **time** from **8.5** to **8.75**
+
+**15 Different Skulltulas**
+* Added type **incskulls** with value **100**
+
+**7 Different Bottled Contents**
+* Changed **jp** from **** to **ビンに詰めたアイテム7種類**
+
+**5 Unused Keys in Gerudo Training Grounds**
+* Changed **time** from **7** to **7.25**
+
+**Boomerang**
+* Changed **time** from **6.75** to **7.25**
+
+**Defeat Big Octo**
+* Changed **time** from **6.25** to **6.75**
+
+**Open 50 Rupee Chest in Wasteland**
+* Changed **jp** from **** to **幻影の砂漠の50ルピーの宝箱を開ける**
+* Changed **time** from **6** to **6.75**
+
+**2 Unused Keys in Gerudo Training Grounds**
+* Changed **time** from **5.25** to **4.25**
+
+**Hookshot**
+* Changed **time** from **5** to **7.5**
+
+**Milk**
+* Changed **time** from **4.75** to **6.5**
+
+**Bottled Poe**
+* Changed **time** from **3** to **2.5**
+
+**Open 3 Gold Rupee Chests**
+* Changed **jp** from **** to **金ルピーの宝箱を3つ開ける**
+
+**2 Skulltulas in Lon Lon Ranch**
+* Changed **jp** from **** to **ロンロン牧場エリアの黄金のスタルチュラ2匹**
+
+**Fairy Ocarina**
+* Changed **time** from **0.5** to **1**
+
+**Lens of Truth**
+* Changed **time** from **0.25** to **1.25**

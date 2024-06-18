@@ -1,3 +1,7 @@
+TL;DR
+
+This option only modifies existing goals, with the same changes described in https://github.com/triforce3250/bingo/wiki/OoT-Bingo-Version-Release-Notes-(10.5,-2024%E2%80%9006%E2%80%9015,-proposed)#tldr. Since there are no new goals, a higher standard deviation is needed to avoid needing a large number of iterations to generate boards. As a result of this, there is less goal/board variety overall and the lower frequency goals are quite low.
+
 META
 ------------
 Iterations - Max: 35, Average: 4.167

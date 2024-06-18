@@ -1,3 +1,7 @@
+TL;DR
+
+This option adds _some_ new goals ("Visit all rooms in X dungeon" goals removed from https://github.com/triforce3250/bingo/wiki/OoT-Bingo-Version-Release-Notes-(10.5,-2024%E2%80%9006%E2%80%9011,-proposed)#added-goals), with the same changes described in https://github.com/triforce3250/bingo/wiki/OoT-Bingo-Version-Release-Notes-(10.5,-2024%E2%80%9006%E2%80%9015,-proposed)#tldr. This option is given if the "Visit all rooms in X dungeon" goals are considered too ambiguous/boring (ambiguity comes from whether the Dungeon Map is needed and if the Boss Room should be visited).
+
 META
 ------------
 Iterations - Max: 40, Average: 3.612

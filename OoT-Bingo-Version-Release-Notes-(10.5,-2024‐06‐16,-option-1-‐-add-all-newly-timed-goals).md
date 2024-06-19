@@ -15,6 +15,8 @@ Common themes:
 * **Remove extra `pg` synergy for BiT BA and Fire -> Forest WW goals**. These goals already have `child2` synergy (for goals that benefit from Back in Time BA) or `forest` synergy (for goals that benefit from Fire to Forest WW).
 * **Fix `bothzl` for goals that can be done with Child ZL or Poacher's Saw RBA**. These goals are timed with the assumption of doing Poacher's Saw RBA (3.5 minutes from trading in Cojiro to Poacher's Saw which is faster than 5.75 minutes for Child ZL). However, the previous way synergies were set up would get subtype synergy from childzl, which is incorrect. An example of this is Ganondoor or Epona's synergy being applied to a Both ZL goal like Double Defense. To fix this, `czl` synergy becomes subtype synergy and `bothzl` synergy becomes redundant and is removed. This doesn't affect the synergy between Child ZL and "Both ZL" goals, and should simplify these synergy categories overall.
 
+Metadata and frequency data: https://docs.google.com/spreadsheets/d/1AbeUzobSpxN115MONHm5lBCDxAzXwHXF5DcnqiWsmtA/edit?gid=0#gid=0
+
 ### Added goals
 * Goal *Summon Pierre in 4 Different Adult Dungeons* was added
 * Goal *All 9 Soft Soil Skulltulas* was added

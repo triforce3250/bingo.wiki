@@ -6,7 +6,7 @@ In addition, at some point too many changes were made (likely to `timey` and som
 
 If this is selected then the spreadsheet here will be copied into the main spreadsheet.
 
-There were also major distribution and average iteration length issues with other candidates. Like 10.4, this uses partial frequency balancing, which means that this is not. Also, many goals have had their selfsynergy adjusted to improve goal distribution and promote goals which historically have had low distributions (7 Maps). To view goal distribution and metadata, see here:
+There were also major distribution and average iteration length issues with other candidates. Like 10.4, this uses partial frequency balancing, which means that this is not as balanced of a distribution as possible (a bit top heavy and lower representation of less frequent goals). Also, many goals have had their selfsynergy adjusted to improve goal distribution and promote goals which historically have had low distributions (7 Maps). To view goal distribution and metadata, see here:
 https://docs.google.com/spreadsheets/d/1XPuFqNmK4VLS9HjxjJn3zUaT5OfwkpkoboXT4RMAkSo/edit?gid=0#gid=0
 
 There are still many, many synergy changes. Most of these fall into one of the categories below (copied from earlier proposal this year):

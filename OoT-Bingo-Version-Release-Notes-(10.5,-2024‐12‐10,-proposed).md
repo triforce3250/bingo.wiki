@@ -1,6 +1,8 @@
 ## TL;DR
 
-Compared to earlier proposals this year, this is a middle-of-the-road solution which does not add all newly timed goals ("Summon Pierre in 4 Adult Dungeons" and "Show the Map with all rooms visited in X" not included here due to further testing and discussion needed). In addition, at some point too many synergy changes were made that the balance tool failed to generate for almost all attempts. So, a new spreadsheet has been used for this which takes many but not all of the changes in earlier proposals: https://docs.google.com/spreadsheets/d/1WwH5h8Y2OZe3RxIubYDG-bp5A3tZjRN_csZa-_FA-CI/edit?gid=166040247#gid=166040247
+Compared to earlier proposals this year, this is a middle-of-the-road solution which does not add all newly timed goals ("Summon Pierre in 4 Adult Dungeons" and "Show the Map with all rooms visited in X" not included here due to further testing and discussion needed). 
+
+In addition, at some point too many changes were made (likely to `timey` and some critical synergies that are hard to debug) that the balance tool failed to complete for almost all attempts. So, a new spreadsheet has been used for this which takes many but not all of the changes in earlier proposals: https://docs.google.com/spreadsheets/d/1WwH5h8Y2OZe3RxIubYDG-bp5A3tZjRN_csZa-_FA-CI/edit?gid=166040247#gid=166040247
 
 If this is selected then the spreadsheet here will be copied into the main spreadsheet.
 
@@ -8,10 +10,6 @@ There were also major distribution and average iteration length issues with othe
 https://docs.google.com/spreadsheets/d/1XPuFqNmK4VLS9HjxjJn3zUaT5OfwkpkoboXT4RMAkSo/edit?gid=0#gid=0
 
 There are still many, many synergy changes. Most of these fall into one of the categories below (copied from earlier proposal this year):
-
-Many goals in Short Bingo have also been retimed after a long period of inactivity. Goals which were too long to be in any cards have been moved out of the goal list.
-
-Common themes:
 
 * **Increase goal length for the most challenging goals as a result of Anti-Bingo**. The goal lengths increased here are notably "All 4 Lon Lon Ranch area Skulltulas" and "All 8 Death Mountain area Skulltulas"
 * **Increase anti-synergies for goals that require back in time**. This applies to Colored Gauntlets goals + Bullet Bag/Scale Upgrades which requires child2.

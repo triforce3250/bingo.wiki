@@ -1,6 +1,6 @@
 ## TL;DR
 
-Compared to earlier proposals this year, this is a middle-of-the-road solution which does not add all newly timed goals (Summon Pierre in 4 Adult Dungeons and Complete the Map in X Dungeon not included here). In addition, at some point too many synergy changes were made that the balance tool failed to generate for almost all attempts. So, a new spreadsheet has been used for this which takes many but not all of the changes in earlier proposals: https://docs.google.com/spreadsheets/d/1WwH5h8Y2OZe3RxIubYDG-bp5A3tZjRN_csZa-_FA-CI/edit?gid=166040247#gid=166040247
+Compared to earlier proposals this year, this is a middle-of-the-road solution which does not add all newly timed goals ("Summon Pierre in 4 Adult Dungeons" and "Show the Map with all rooms visited in X" not included here due to further testing and discussion needed). In addition, at some point too many synergy changes were made that the balance tool failed to generate for almost all attempts. So, a new spreadsheet has been used for this which takes many but not all of the changes in earlier proposals: https://docs.google.com/spreadsheets/d/1WwH5h8Y2OZe3RxIubYDG-bp5A3tZjRN_csZa-_FA-CI/edit?gid=166040247#gid=166040247
 
 If this is selected then the spreadsheet here will be copied into the main spreadsheet.
 

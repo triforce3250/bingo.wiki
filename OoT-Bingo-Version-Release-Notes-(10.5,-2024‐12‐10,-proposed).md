@@ -9,6 +9,8 @@ If this is selected then the spreadsheet here will be copied into the main sprea
 There were also major distribution and average iteration length issues with other candidates. Like 10.4, this uses partial frequency balancing, which means that this is not as balanced of a distribution as possible (a bit top heavy and lower representation of less frequent goals). Also, many goals have had their selfsynergy adjusted to improve goal distribution and promote goals which historically have had low distributions (7 Maps). To view goal distribution and metadata, see here:
 https://docs.google.com/spreadsheets/d/1XPuFqNmK4VLS9HjxjJn3zUaT5OfwkpkoboXT4RMAkSo/edit?gid=0#gid=0
 
+Example boards: https://docs.google.com/spreadsheets/d/1q82Sfg18hvRb8nM7b0k6fYfV7wHFmepx5ueeLpAD9gc/edit?gid=98586164#gid=98586164
+
 There are still many, many synergy changes. Most of these fall into one of the categories below (copied from earlier proposal this year):
 
 * **Increase goal length for the most challenging goals as a result of Anti-Bingo**. The goal lengths increased here are notably "All 4 Lon Lon Ranch area Skulltulas" and "All 8 Death Mountain area Skulltulas"

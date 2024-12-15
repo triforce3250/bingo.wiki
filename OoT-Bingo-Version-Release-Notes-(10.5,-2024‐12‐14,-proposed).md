@@ -13,15 +13,16 @@ Example boards: https://docs.google.com/spreadsheets/d/1b-zJ8BrQejh1Ee6Kg8TOJycv
 ## Normal Bingo
 
 ### Added goals
+* Goal *3 Swords* was added
+* Goal *4 Bottles of Milk* was added
 * Goal *5 Top Row Songs* was added
-* Goal *All 8 Skulltulas in Bottom of the Well & Shadow Temple* was added
+* Goal *All 9 Soft Soil Skulltulas* was added
+* Goal *Beat the Deku Tree & Forest Temple* was added
 * Goal *Beat Dodongo's Cavern & Fire Temple* was added
 * Goal *Beat Jabu-Jabu's Belly & Water Temple* was added
-* Goal *All 9 Soft Soil Skulltulas* was added
+* Goal *All 8 Skulltulas in Bottom of the Well & Shadow Temple* was added
 * Goal *All 8 Skulltulas in Ice Cavern & Spirit Temple* was added
-* Goal *4 Bottles of Milk* was added
-* Goal *Beat the Deku Tree & Forest Temple* was added
-* Goal *3 Swords* was added
+
 
 ### Changed goals
 
@@ -1242,15 +1243,15 @@ Example boards: https://docs.google.com/spreadsheets/d/1b-zJ8BrQejh1Ee6Kg8TOJycv
 
 ### Added goals
 * Goal *20 Different Skulltulas* was added
-* Goal *Obtain 12 Different Heart Pieces* was added
 * Goal *Clear 4 Silver Rupee Rooms* was added
 * Goal *Defeat 3 Different Stalfos* was added
-* Goal *6 Different Unused Keys in Gerudo Training Grounds* was added
 * Goal *Obtain 8 Different Heart Pieces* was added
-* Goal *Exactly 30 Deku Sticks* was added
-* Goal *Exactly 20 Deku Sticks* was added
+* Goal *Obtain 12 Different Heart Pieces* was added
 
 ### Removed goals
+
+_Note: These goals have always been long for short bingo and thus were unable to be generated, they are simply being moved out of the goal list._
+
 * Goal *Spooky Mask* was removed
 * Goal *Two Fairy Spells* was removed
 * Goal *Nayru's Love* was removed
@@ -1259,10 +1260,14 @@ Example boards: https://docs.google.com/spreadsheets/d/1b-zJ8BrQejh1Ee6Kg8TOJycv
 * Goal *Both HPs in Lost Woods* was removed
 * Goal *Silver Gauntlets* was removed
 * Goal *9 Magic Beans* was removed
-* Goal *6 Unused Keys in Gerudo Training Grounds* was removed
-* Goal *30 Deku Sticks* was removed
 * Goal *Hookshot* was removed
-* Goal *20 Deku Sticks* was removed
+
+
+### Renamed goals
+
+* Goal *20 Deku Sticks* was renamed *Exactly 20 Deku Sticks*
+* Goal *30 Deku Sticks* was renamed *Exactly 30 Deku Sticks*
+* Goal *6 Unused Keys in Gerudo Training Grounds* was renamed *6 Different Unused Keys in Gerudo Training Grounds*
 
 ### Changed goals
 

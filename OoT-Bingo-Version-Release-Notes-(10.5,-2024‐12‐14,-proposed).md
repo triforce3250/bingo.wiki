@@ -2,7 +2,11 @@
 
 This is almost identical to the previous proposal, see TL;DR for breakdown of types of changes here: [https://github.com/triforce3250/bingo/wiki/OoT-Bingo-Version-Release-Notes-(10.5,-2024‐12‐10,-proposed)](https://github.com/triforce3250/bingo/wiki/OoT-Bingo-Version-Release-Notes-(10.5,-2024%E2%80%9012%E2%80%9010,-proposed))
 
-However, 5 new combination goals (Beat 2 dungeons or All X skulltulas in minidungeon + dungeon) have been added, inspired by Hell Bingo. Although this might not seem significant, it greatly improves both the distribution and number of iterations needed for generation!
+However, 5 new combination goals (of the form "Beat X Child Dungeon & X Adult Dungeon", "All X Skulltulas in Minidungeon & Dungeon") have been added, inspired by Hell Bingo. Although this might not seem significant, it greatly improves both the distribution and number of iterations needed for generation! This was a last ditch effort and seems to only have positives without the downside of adding a large number of completely foreign goals.
+
+Frequency distribution: https://docs.google.com/spreadsheets/d/1-14iH3jwn_eWwveMej2dqcPxfPwgaJV25iKdQ3dYMKg/edit?gid=0#gid=0
+
+Example boards: https://docs.google.com/spreadsheets/d/1b-zJ8BrQejh1Ee6Kg8TOJycvX4YLX6Ivc6IBuNlrlRY/edit?gid=2064838624#gid=2064838624
 
 ## Normal Bingo
 

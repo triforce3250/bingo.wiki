@@ -1,0 +1,621 @@
+# TL;DR
+
+Timing and synergy changes in a few areas. No new goals.
+
+- Adjusted a few goal times which incorrectly included the `endon` time. Most notable are Beat Jabu goals and "Silver Gauntlets"
+- Adjustments for new goal times after recent timings. Most notable are "5 Top Row Songs" and "4 Bottles of Milk"
+- Added a few new synergies to handle RBA traps that require Back in Time showing up with Back in Time goals: `bulletbagchild2`, `silverscale`, `silverscalechild2`
+  -  These are set up similar to the recently added `spiritzl` synergy which has the `min -2` synergy filter, which only activates if the targeted goal (Bullet Bag, Silver Scale) plus 2 goals with subtype synergy (expected to be an RBA trap goal + Back in Time goal) are all present
+- Added a `jjump` synergy to account for antisynergies with "4 Bottles of Milk" and goals which do Jungle Jump
+- Miscellaneous adjustments based on strong rows
+  - Adding missing `marketgs` to ChildZL goals, Map/Compass/Boss Key synergies to X Different Heart Pieces goals, a few other missing or incorrect synergies
+- Renamed a few synergies to clarify their usage. Notably `childchu` to `chucojiro` to reflect that this is for antisynergies with needing both Bottom of the Well bombchus and Cojiro, and `texttransfer` to `sariattg` and adding a `hpttg` for goals which use Glitched HP Text for Text Transfer Glitch (TTG). Removed some 0 synergies from the `chucojiro` column in cases where Child Cojiro is easily obtained, to avoid incorrect antisynergies
+- Added a `shadowzl` synergy with `min -2` synergy filter to handle triple goal synergies which benefit from Shadow Temple with Zelda's Lullaby which weren't previously handled, specifically Boss Key goals
+- Adjusted the time of a couple long goals ("Clear 10 Silver Rupee Rooms", "Quiver (50)") after retimings.
+ 
+
+### Changed goals
+
+**Fill 20 Item Inventory Slots**
+* Removed type **botw** (was **0**)
+* Added subtype **shadowzl** with value **2**
+
+**5 Top Row Songs**
+* Changed **time** from **18.25** to **14.25**
+* Added type **czl** with value **5.75**
+* Changed type **saria** from **4.75** to **2.75**
+* Added type **sariattg** with value **4.5**
+* Removed type **child2** (was **2.5**)
+* Removed type **forest** (was **3**)
+* Removed type **pg** (was **2.25**)
+* Removed type **poachers** (was **3.5**)
+* Removed type **texttransfer** (was **4.5**)
+* Added subtype **child2** with value **2**
+* Added subtype **swords** with value **0.5**
+* Removed subtype **aganon** (was **0.25**)
+* Removed subtype **bothzl** (was **-3.5**)
+* Removed subtype **botw** (was **-1**)
+* Removed subtype **childchu** (was **-1.5**)
+* Removed subtype **chuczl** (was **1.5**)
+* Removed subtype **czl** (was **3.5**)
+
+**Defeat 10 Different Stalfos**
+* Added type **jjump** with value **1**
+* Added subtype **saria** with value **1.5**
+* Added subtype **shadowzl** with value **2**
+
+**1 Unused Small Key in each Adult Dungeon**
+* Added subtype **saria** with value **1.5**
+* Added subtype **shadowzl** with value **2**
+
+**Clear 10 Silver Rupee Rooms**
+* Changed **skill** from **0.5** to **1**
+* Changed **time** from **17.5** to **18.5**
+* Changed type **bganon** from **-1.75** to **-0.75**
+* Changed type **cganon** from **1.75** to **0.75**
+* Added type **endon** with value **-0.5**
+* Added subtype **shadowzl** with value **2**
+
+**7 Maps**
+* Changed **time** from **17.5** to **16.5**
+* Added type **chucojiro** with value **0**
+* Removed type **childchu** (was **0**)
+* Changed rowtype **bottle** from **100** to **1**
+
+**Open 3 Boss Key Doors**
+* Added type **shadowzl** with value **2**
+
+**All 3 Elemental Arrows**
+* Added subtype **chucojiro** with value **-1.5**
+* Added subtype **hpttg** with value **1.75**
+* Added subtype **sariattg** with value **1.75**
+* Added subtype **shadowzl** with value **2**
+* Removed subtype **childchu** (was **-1.5**)
+* Removed subtype **texttransfer** (was **1.75**)
+
+**All 8 Skulltulas in Bottom of the Well & Shadow Temple**
+* Added type **chucojiro** with value **0**
+* Removed type **childchu** (was **0**)
+* Added subtype **shadowzl** with value **2**
+
+**1 Skulltula from each Adult Dungeon**
+* Added subtype **saria** with value **1.5**
+* Added subtype **shadowzl** with value **2**
+
+**10 Songs**
+* Added subtype **chucojiro** with value **-1.5**
+* Added subtype **itemslots** with value **2**
+* Removed subtype **childchu** (was **-1.5**)
+* Removed subtype **chuczl** (was **1.5**)
+
+**3 Swords, Tunics, Boots, and Shields**
+* Added subtype **bulletbagchild2** with value **3**
+* Added subtype **chucojiro** with value **-1**
+* Added subtype **silverscale** with value **-3**
+* Added subtype **silverscalechild2** with value **3**
+* Removed subtype **childchu** (was **-1**)
+
+**Two Fairy Spells**
+* Changed subtype **child2** from **5.5** to **2.5**
+* Added subtype **chucojiro** with value **-1.5**
+* Added subtype **marketgs** with value **2**
+* Added subtype **shadowzl** with value **2**
+* Removed subtype **childchu** (was **-1.5**)
+
+**Beat Dodongo's Cavern & Fire Temple**
+* Removed type **gfadult** (was **2**)
+* Added subtype **gfadult** with value **2**
+* Removed subtype **child2** (was **1.5**)
+
+**Beat Jabu-Jabu's Belly & Water Temple**
+* Changed **time** from **15.5** to **14.5**
+* Added type **hpttg** with value **4.5**
+
+**Obtain 4 Different Heart Containers**
+* Added subtype **aganon** with value **1.25**
+* Added subtype **bganon** with value **-1.25**
+* Added subtype **bosskey** with value **2**
+
+**All 4 Market area Skulltulas**
+* Added subtype **bulletbagchild2** with value **6**
+* Added subtype **silverscalechild2** with value **6**
+
+**All 9 Soft Soil Skulltulas**
+* Removed type **child2** (was **4**)
+* Removed type **childchu** (was **0**)
+* Removed type **zfchild** (was **1**)
+* Added subtype **bosskey** with value **2**
+* Added subtype **child2** with value **2**
+* Added subtype **gfboth** with value **-0.25**
+* Added subtype **map** with value **3**
+* Added subtype **swords** with value **0.5**
+
+**Biggoron's Sword**
+* Removed type **swords** (was **1**)
+* Added subtype **chucojiro** with value **-1.5**
+* Added subtype **hpttg** with value **3.5**
+* Added subtype **sariattg** with value **3.5**
+* Added subtype **shadowzl** with value **2**
+* Added subtype **swords** with value **1**
+* Removed subtype **childchu** (was **-1.5**)
+* Removed subtype **texttransfer** (was **3.5**)
+
+**Green Gauntlets**
+* Added type **chucojiro** with value **0**
+* Added type **sariattg** with value **4.5**
+* Removed type **childchu** (was **0**)
+* Removed type **texttransfer** (was **4.5**)
+* Added subtype **bulletbagchild2** with value **6**
+* Added subtype **child2** with value **2.5**
+* Added subtype **map** with value **2**
+* Added subtype **marketgs** with value **2**
+* Added subtype **shadowzl** with value **2**
+* Added subtype **silverscale** with value **-6**
+* Added subtype **silverscalechild2** with value **6**
+
+**All 5 Skulltulas in Water Temple**
+* Added subtype **chucojiro** with value **-1.5**
+* Removed subtype **childchu** (was **-1.5**)
+
+**Map & Compass in Spirit Temple**
+* Added subtype **chucojiro** with value **-1.5**
+* Removed subtype **childchu** (was **-1.5**)
+
+**Clear 8 Silver Rupee Rooms**
+* Changed type **bganon** from **-1.75** to **-0.75**
+* Changed type **cganon** from **1.75** to **0.75**
+* Added type **endon** with value **-0.5**
+* Added subtype **shadowzl** with value **2**
+
+**Din's Fire**
+* Added type **chucojiro** with value **0**
+* Removed type **childchu** (was **0**)
+* Changed subtype **marketgs** from **4** to **2**
+* Added subtype **shadowzl** with value **2**
+
+**Goron Bracelet**
+* Added type **chucojiro** with value **0**
+* Added type **sariattg** with value **4.5**
+* Removed type **childchu** (was **0**)
+* Removed type **texttransfer** (was **4.5**)
+* Added subtype **map** with value **2**
+* Added subtype **shadowzl** with value **2**
+
+**All 5 Skulltulas in Shadow Temple**
+* Added subtype **chucojiro** with value **-1.5**
+* Added subtype **shadowzl** with value **2**
+* Removed subtype **childchu** (was **-1.5**)
+
+**Open the Final Door of Spirit Trial**
+* Added subtype **chucojiro** with value **-1.5**
+* Removed subtype **childchu** (was **-1.5**)
+
+**Quiver (50)**
+* Changed **skill** from **0** to **0.5**
+* Changed **time** from **12.5** to **13.5**
+* Added subtype **chucojiro** with value **-1.5**
+* Removed subtype **childchu** (was **-1.5**)
+
+**Defeat Meg (Purple Poe)**
+* Added type **jjump** with value **1**
+
+**Obtain all 5 Small Keys in Shadow Temple**
+* Added subtype **chucojiro** with value **-1.5**
+* Added subtype **shadowzl** with value **2**
+* Removed subtype **childchu** (was **-1.5**)
+
+**Obtain 16 Different Heart Pieces**
+* Added type **gfboth** with value **-2**
+* Added type **gfchild** with value **2**
+* Added subtype **bosskey** with value **1**
+* Added subtype **compass** with value **3**
+* Added subtype **map** with value **3**
+
+**Nayru's Love**
+* Added subtype **chucojiro** with value **-1.5**
+* Added subtype **shadowzl** with value **2**
+* Removed subtype **childchu** (was **-1.5**)
+
+**Fire Medallion**
+* Removed subtype **child2** (was **1.5**)
+
+**3 Swords & 3 Shields**
+* Added subtype **bulletbagchild2** with value **3**
+* Added subtype **chucojiro** with value **-1**
+* Added subtype **silverscale** with value **-3**
+* Added subtype **silverscalechild2** with value **3**
+* Removed subtype **childchu** (was **-1**)
+
+**Frog's HP**
+* Added subtype **bulletbagchild2** with value **6**
+* Added subtype **silverscalechild2** with value **6**
+
+**Beat the Fire Temple**
+* Removed subtype **child2** (was **1.5**)
+
+**6 Maps**
+* Changed **time** from **10.5** to **9.75**
+* Added type **chucojiro** with value **0**
+* Removed type **childchu** (was **0**)
+* Changed rowtype **bottle** from **1.5** to **1**
+
+**Obtain 3 Different Heart Containers**
+* Added subtype **aganon** with value **1.25**
+* Added subtype **bganon** with value **-1.25**
+* Added subtype **bosskey** with value **2**
+
+**Light Arrows**
+* Added subtype **chucojiro** with value **-1.5**
+* Added subtype **hpttg** with value **4.25**
+* Added subtype **sariattg** with value **4.25**
+* Added subtype **shadowzl** with value **2**
+* Removed subtype **childchu** (was **-1.5**)
+* Removed subtype **texttransfer** (was **4.25**)
+
+**Saria's Song**
+* Added type **chucojiro** with value **0**
+* Added type **sariattg** with value **4.5**
+* Removed type **childchu** (was **0**)
+* Removed type **texttransfer** (was **4.5**)
+* Added subtype **map** with value **2**
+* Added subtype **shadowzl** with value **2**
+
+**4 Bottles of Milk**
+* Changed **skill** from **0.75** to **0.5**
+* Changed **time** from **10.75** to **9**
+* Added subtype **jjump** with value **-1**
+
+**5 Zora area HPs**
+* Added type **hpttg** with value **4.5**
+* Added subtype **marketgs** with value **2**
+* Changed rowtype **ms** from **100** to **2**
+
+**All 4 Wasteland/ Colossus area Skulltulas**
+* Removed type **childchu** (was **0**)
+* Added subtype **gfboth** with value **-0.25**
+
+**8 Different Unused Keys in Gerudo Training Grounds**
+* Added subtype **chucojiro** with value **-1.5**
+* Removed subtype **childchu** (was **-1.5**)
+* Changed rowtype **ms** from **7** to **4**
+
+**Beat the Deku Tree & Forest Temple**
+* Added subtype **bulletbagchild2** with value **3**
+* Added subtype **silverscalechild2** with value **3**
+
+**Defeat Volvagia**
+* Removed subtype **child2** (was **1.5**)
+
+**Blue Gauntlets**
+* Added subtype **bulletbagchild2** with value **6**
+* Added subtype **silverscale** with value **-6**
+* Added subtype **silverscalechild2** with value **6**
+
+**Spirit Temple Boss Key**
+* Added subtype **chucojiro** with value **-1.5**
+* Added subtype **hpttg** with value **4.5**
+* Added subtype **sariattg** with value **4.5**
+* Added subtype **shadowzl** with value **2**
+* Removed subtype **childchu** (was **-1.5**)
+* Removed subtype **texttransfer** (was **4.5**)
+
+**9 Songs**
+* Added subtype **chucojiro** with value **-1.5**
+* Added subtype **itemslots** with value **1**
+* Removed subtype **childchu** (was **-1.5**)
+
+**Farore's Wind**
+* Added subtype **chucojiro** with value **-1.5**
+* Added subtype **shadowzl** with value **2**
+* Removed subtype **childchu** (was **-1.5**)
+
+**7 Different Unused Keys in Gerudo Training Grounds**
+* Added subtype **chucojiro** with value **-1.5**
+* Removed subtype **childchu** (was **-1.5**)
+
+**Beat Jabu-Jabu's Belly**
+* Changed **time** from **9.75** to **8.75**
+* Added type **hpttg** with value **4.5**
+
+**Forest Temple Boss Key**
+* Added subtype **poachers** with value **2.25**
+
+**4 Skulltulas in Shadow Temple**
+* Changed **time** from **9.5** to **8.25**
+* Added subtype **shadowzl** with value **2**
+
+**Double Magic**
+* Added subtype **chucojiro** with value **-1.5**
+* Added subtype **shadowzl** with value **2**
+* Removed subtype **childchu** (was **-1.5**)
+
+**Double Defense**
+* Added type **aganon** with value **1**
+* Added subtype **chucojiro** with value **-1.5**
+* Added subtype **shadowzl** with value **2**
+* Removed subtype **aganon** (was **0.5**)
+* Removed subtype **childchu** (was **-1.5**)
+
+**Win Bombchu Bowling Prize**
+* Added type **chucojiro** with value **0**
+* Removed type **childchu** (was **0**)
+
+**Silver Gauntlets**
+* Changed **time** from **8.75** to **7.75**
+
+**Open the Final Door of Forest Trial**
+* Added type **chucojiro** with value **0**
+* Removed type **childchu** (was **0**)
+
+**Open 2 Boss Key Doors**
+* Added type **shadowzl** with value **2**
+
+**3 Swords & 3 Boots**
+* Added subtype **bulletbagchild2** with value **3**
+* Added subtype **chucojiro** with value **-1**
+* Added subtype **silverscale** with value **-3**
+* Added subtype **silverscalechild2** with value **3**
+* Removed subtype **childchu** (was **-1**)
+
+**Fire Arrows**
+* Added subtype **chucojiro** with value **-1.5**
+* Removed subtype **childchu** (was **-1.5**)
+
+**Keaton Mask**
+* Added type **chucojiro** with value **0**
+* Removed type **childchu** (was **0**)
+* Added subtype **shadowzl** with value **2**
+
+**All 4 Lon Lon Ranch area Skulltulas**
+* Added type **chucojiro** with value **0**
+* Removed type **childchu** (was **0**)
+
+**Defeat Barinade**
+* Changed **time** from **8.5** to **8.25**
+* Added type **hpttg** with value **4.5**
+
+**Fairy Bow**
+* Added type **jjump** with value **1**
+
+**All 8 Death Mountain area Skulltulas**
+* Added type **chucojiro** with value **0**
+* Removed type **childchu** (was **0**)
+
+**Shadow Temple Boss Key**
+* Added subtype **chucojiro** with value **-1.5**
+* Added subtype **shadowzl** with value **2**
+* Removed subtype **childchu** (was **-1.5**)
+
+**8 Songs**
+* Added subtype **chucojiro** with value **-1.5**
+* Removed subtype **childchu** (was **-1.5**)
+
+**3 Boss Keys**
+* Added type **shadowzl** with value **2**
+
+**All 4 Gerudo Valley area Skulltulas**
+* Added type **chucojiro** with value **0**
+* Removed type **childchu** (was **0**)
+
+**Gerudo's Card**
+* Changed **skill** from **0** to **0.25**
+* Changed **time** from **7.75** to **8**
+
+**Map & Compass in Jabu-Jabu**
+* Added type **hpttg** with value **4.5**
+
+**Open the Final Door of Light Trial**
+* Added subtype **chucojiro** with value **-1.5**
+* Added subtype **shadowzl** with value **2**
+* Removed subtype **childchu** (was **-1.5**)
+
+**5 Maps**
+* Changed **time** from **7** to **6.5**
+* Added type **chucojiro** with value **0**
+* Removed type **childchu** (was **0**)
+
+**Obtain 12 Different Heart Pieces**
+* Added subtype **bosskey** with value **1**
+* Added subtype **compass** with value **1.5**
+* Added subtype **gfboth** with value **-1**
+* Added subtype **gfchild** with value **1**
+* Added subtype **map** with value **1.5**
+
+**Open 50 Rupee chest in Wasteland**
+* Removed type **childchu** (was **0**)
+* Added subtype **gfboth** with value **-0.25**
+* Removed subtype **child2** (was **2**)
+
+**Forest Medallion**
+* Added subtype **bulletbagchild2** with value **3**
+* Added subtype **hpttg** with value **3.75**
+* Added subtype **sariattg** with value **3.75**
+* Added subtype **silverscalechild2** with value **3**
+* Removed subtype **botw** (was **-1**)
+* Removed subtype **childchu** (was **-1**)
+* Removed subtype **texttransfer** (was **3.75**)
+
+**Bronze Gauntlets**
+* Added subtype **bulletbagchild2** with value **6**
+* Added subtype **silverscale** with value **-6**
+* Added subtype **silverscalechild2** with value **6**
+
+**Open the Final Door of Fire Trial**
+* Changed **skill** from **0.25** to **0.75**
+* Changed **time** from **6.5** to **7**
+* Changed subtype **gtunic** from **0.25** to **0.75**
+
+**7 Songs**
+* Added subtype **chucojiro** with value **-1.5**
+* Removed subtype **childchu** (was **-1.5**)
+
+**All 8 Kakariko area Skulltulas**
+* Added type **chucojiro** with value **0**
+* Removed type **childchu** (was **0**)
+
+**37th Heart Piece (Child Fortress)**
+* Removed type **childchu** (was **0**)
+* Added subtype **gfboth** with value **-0.25**
+* Removed subtype **child2** (was **2**)
+
+**Boomerang**
+* Added type **hpttg** with value **4.5**
+
+**4 Unused Keys in Forest Temple**
+* Added subtype **saria** with value **1.5**
+
+**500 Rupees**
+* Changed subtype **bulletbag** from **-3** to **-6**
+* Added subtype **bulletbagchild2** with value **6**
+* Added subtype **chucojiro** with value **-1**
+* Added subtype **silverscale** with value **-6**
+* Added subtype **silverscalechild2** with value **6**
+* Removed subtype **childchu** (was **-1**)
+
+**All 5 Skulltulas in Dodongo's Cavern**
+* Changed **skill** from **0** to **0.25**
+* Changed **time** from **5.25** to **5.5**
+
+**Beat the Forest Temple**
+* Added subtype **bulletbagchild2** with value **3**
+* Added subtype **silverscalechild2** with value **3**
+
+**Water Medallion**
+* Added subtype **hpttg** with value **4.5**
+* Added subtype **sariattg** with value **4.5**
+* Removed subtype **childchu** (was **-1**)
+* Removed subtype **texttransfer** (was **4.5**)
+
+**6 Songs**
+* Added subtype **chucojiro** with value **-1.5**
+* Removed subtype **childchu** (was **-1.5**)
+
+**2 Boss Keys**
+* Added type **shadowzl** with value **2**
+
+**Clear 4 Silver Rupee Rooms**
+* Added subtype **map** with value **2**
+* Added subtype **shadowzl** with value **2**
+
+**Bullet Bag (40)**
+* Added type **bulletbagchild2** with value **6**
+* Added subtype **cganon** with value **1**
+* Added subtype **compass** with value **2**
+* Added subtype **czl** with value **1**
+* Added subtype **map** with value **2**
+
+**Iron Boots**
+* Changed rowtype **ms** from **2** to **1.25**
+
+**Beat Dodongo's Cavern**
+* Removed type **endon** (was **-1**)
+* Removed type **gfadult** (was **2**)
+* Added subtype **gfadult** with value **2**
+
+**Defeat Phantom Ganon**
+* Added subtype **bulletbagchild2** with value **2.5**
+* Added subtype **silverscalechild2** with value **2.5**
+
+**Plant bean in Death Mountain Crater**
+* Added type **chucojiro** with value **0**
+* Removed type **childchu** (was **0**)
+
+**Map & Compass in Shadow Temple**
+* Added subtype **shadowzl** with value **2**
+
+**4 Songs**
+* Added subtype **chucojiro** with value **-1.5**
+* Removed subtype **childchu** (was **-1.5**)
+
+**Giant's Wallet**
+* Changed subtype **bulletbag** from **-3** to **-6**
+* Added subtype **bulletbagchild2** with value **6**
+* Added subtype **chucojiro** with value **-1**
+* Added subtype **silverscale** with value **-6**
+* Added subtype **silverscalechild2** with value **6**
+* Removed subtype **childchu** (was **-1**)
+
+**4 Maps**
+* Added type **chucojiro** with value **0**
+* Removed type **childchu** (was **0**)
+
+**Blue Fire**
+* Removed subtype **incmilkbottles** (was **-2**)
+
+**All 3 Skulltulas in Ice Cavern**
+* Changed rowtype **ms** from **1** to **2**
+
+**Fairy Slingshot**
+* Added subtype **cganon** with value **1**
+* Added subtype **czl** with value **0.5**
+
+**Map & Compass in Deku Tree**
+* Added subtype **cganon** with value **1**
+* Added subtype **czl** with value **0.5**
+
+**Defeat Queen Gohma**
+* Changed subtype **czl** from **0.5** to **1**
+
+**3 Swords & 3 Tunics**
+* Added subtype **bulletbagchild2** with value **3**
+* Added subtype **chucojiro** with value **-1**
+* Added subtype **silverscale** with value **-3**
+* Added subtype **silverscalechild2** with value **3**
+* Removed subtype **childchu** (was **-1**)
+
+**Blue Potion**
+* Added subtype **bulletbag** with value **-3**
+* Added subtype **bulletbagchild2** with value **3**
+* Added subtype **chucojiro** with value **-1.5**
+* Added subtype **silverscale** with value **-3**
+* Added subtype **silverscalechild2** with value **3**
+* Removed subtype **childchu** (was **-1.5**)
+
+**Silver Scale**
+* Added type **silverscale** with value **100**
+* Added type **silverscalechild2** with value **6**
+* Removed type **cuccorba** (was **-6**)
+
+**All 3 Skulltulas in Bottom of the Well**
+* Added type **chucojiro** with value **0**
+* Removed type **childchu** (was **0**)
+
+**Defeat King Dodongo**
+* Removed type **endon** (was **-0.5**)
+
+**3 Swords**
+* Added subtype **bulletbagchild2** with value **3**
+* Added subtype **chucojiro** with value **-1**
+* Added subtype **silverscale** with value **-3**
+* Added subtype **silverscalechild2** with value **3**
+* Removed subtype **childchu** (was **-1**)
+
+**Exactly 30 Deku Sticks**
+* Added subtype **bulletbagchild2** with value **3**
+* Added subtype **chucojiro** with value **-0.5**
+* Removed subtype **childchu** (was **-0.5**)
+
+**Quiver (40)**
+* Added subtype **chucojiro** with value **-1.5**
+* Removed subtype **childchu** (was **-1.5**)
+
+**Bolero of Fire**
+* Added subtype **lightarrow** with value **-1.5**
+
+**Giant's Knife**
+* Removed type **swords** (was **1**)
+* Added subtype **bulletbagchild2** with value **3**
+* Added subtype **silverscale** with value **-3**
+* Added subtype **silverscalechild2** with value **3**
+* Added subtype **swords** with value **1**
+
+**Bomb Bag (30)**
+* Added subtype **chucojiro** with value **-1.5**
+* Removed subtype **childchu** (was **-1.5**)
+
+**Bullet Bag (50)**
+* Added type **bulletbagchild2** with value **6**
+
+**Map & Compass in Bottom of the Well**
+* Added type **chucojiro** with value **0**
+* Removed type **childchu** (was **0**)
